@@ -1,6 +1,101 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_Ej15IO24EfGHE_h2XIBrfg" name="uniDorm Accomodation office uml">
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_Ej15IO24EfGHE_h2XIBrfg" name="uniDorm Accomodation office uml">
   <packageImport xmi:type="uml:PackageImport" xmi:id="_Eq900O24EfGHE_h2XIBrfg">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
+  <packagedElement xmi:type="uml:Class" xmi:id="_ewePAO3BEfG71uDjC_ehQw" name="UniDorm Accomodation office-Contractor and work Order Managment" useCase="_p6xkQO3BEfG71uDjC_ehQw _s0_SoO3BEfG71uDjC_ehQw _tKu5IO3BEfG71uDjC_ehQw _tu7yYO3BEfG71uDjC_ehQw _5EgjgO3BEfG71uDjC_ehQw _8hMFwO3BEfG71uDjC_ehQw _9BR7EO3BEfG71uDjC_ehQw _9euFAO3BEfG71uDjC_ehQw _91ipkO3BEfG71uDjC_ehQw _-WpLgO3BEfG71uDjC_ehQw __GFrcO3BEfG71uDjC_ehQw">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_p6xkQO3BEfG71uDjC_ehQw" name="Manage Contractors" subject="_ewePAO3BEfG71uDjC_ehQw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_s0_SoO3BEfG71uDjC_ehQw" name="Validate work Order" subject="_ewePAO3BEfG71uDjC_ehQw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_tKu5IO3BEfG71uDjC_ehQw" name="Dispatch work Order" subject="_ewePAO3BEfG71uDjC_ehQw">
+      <include xmi:type="uml:Include" xmi:id="_gfFQcO3CEfG71uDjC_ehQw" addition="_s0_SoO3BEfG71uDjC_ehQw"/>
+      <include xmi:type="uml:Include" xmi:id="_neYk4O3CEfG71uDjC_ehQw" addition="_9euFAO3BEfG71uDjC_ehQw"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_tu7yYO3BEfG71uDjC_ehQw" name="Monitor SLA" subject="_ewePAO3BEfG71uDjC_ehQw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_5EgjgO3BEfG71uDjC_ehQw" name="Review Invoices" subject="_ewePAO3BEfG71uDjC_ehQw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_8hMFwO3BEfG71uDjC_ehQw" name="Record Invoices Againt Budget " subject="_ewePAO3BEfG71uDjC_ehQw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_9BR7EO3BEfG71uDjC_ehQw" name="Create work Order" subject="_ewePAO3BEfG71uDjC_ehQw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_9euFAO3BEfG71uDjC_ehQw" name="Assign Contractors " subject="_ewePAO3BEfG71uDjC_ehQw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_91ipkO3BEfG71uDjC_ehQw" name="Track Work Order Progress" subject="_ewePAO3BEfG71uDjC_ehQw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_-WpLgO3BEfG71uDjC_ehQw" name="Submit Invoices" subject="_ewePAO3BEfG71uDjC_ehQw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="__GFrcO3BEfG71uDjC_ehQw" name="Approve Invoices" subject="_ewePAO3BEfG71uDjC_ehQw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_o_7QIO3CEfG71uDjC_ehQw" name="External Contractor"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_rB35wO3CEfG71uDjC_ehQw" name="Accomodation Office Staff"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_7KotEO3CEfG71uDjC_ehQw" memberEnd="_7KotE-3CEfG71uDjC_ehQw _7KotFO3CEfG71uDjC_ehQw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_7KotEe3CEfG71uDjC_ehQw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_7KotEu3CEfG71uDjC_ehQw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_7KotE-3CEfG71uDjC_ehQw" name="manage contractors" type="_p6xkQO3BEfG71uDjC_ehQw" association="_7KotEO3CEfG71uDjC_ehQw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_7KotFO3CEfG71uDjC_ehQw" name="accomodation office staff" type="_rB35wO3CEfG71uDjC_ehQw" association="_7KotEO3CEfG71uDjC_ehQw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_8uLjcO3CEfG71uDjC_ehQw" memberEnd="_8uMKgu3CEfG71uDjC_ehQw _8uMKg-3CEfG71uDjC_ehQw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8uMKgO3CEfG71uDjC_ehQw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_8uMKge3CEfG71uDjC_ehQw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_8uMKgu3CEfG71uDjC_ehQw" name="validate work order" type="_s0_SoO3BEfG71uDjC_ehQw" association="_8uLjcO3CEfG71uDjC_ehQw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_8uMKg-3CEfG71uDjC_ehQw" name="accomodation office staff" type="_rB35wO3CEfG71uDjC_ehQw" association="_8uLjcO3CEfG71uDjC_ehQw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_EeBkAO3DEfG71uDjC_ehQw" memberEnd="_EeBkA-3DEfG71uDjC_ehQw _EeBkBO3DEfG71uDjC_ehQw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_EeBkAe3DEfG71uDjC_ehQw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_EeBkAu3DEfG71uDjC_ehQw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_EeBkA-3DEfG71uDjC_ehQw" name="dispatch work order" type="_tKu5IO3BEfG71uDjC_ehQw" association="_EeBkAO3DEfG71uDjC_ehQw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_EeBkBO3DEfG71uDjC_ehQw" name="accomodation office staff" type="_rB35wO3CEfG71uDjC_ehQw" association="_EeBkAO3DEfG71uDjC_ehQw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_JZmGIO3DEfG71uDjC_ehQw" memberEnd="_JZmtMu3DEfG71uDjC_ehQw _JZnUQO3DEfG71uDjC_ehQw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_JZmtMO3DEfG71uDjC_ehQw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_JZmtMe3DEfG71uDjC_ehQw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_JZmtMu3DEfG71uDjC_ehQw" name="monitor sla" type="_tu7yYO3BEfG71uDjC_ehQw" association="_JZmGIO3DEfG71uDjC_ehQw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_JZnUQO3DEfG71uDjC_ehQw" name="accomodation office staff" type="_EeBkAO3DEfG71uDjC_ehQw" association="_JZmGIO3DEfG71uDjC_ehQw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_PT0o4O3DEfG71uDjC_ehQw" memberEnd="_PT1P8u3DEfG71uDjC_ehQw _PT1P8-3DEfG71uDjC_ehQw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_PT1P8O3DEfG71uDjC_ehQw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_PT1P8e3DEfG71uDjC_ehQw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_PT1P8u3DEfG71uDjC_ehQw" name="review invoices" type="_5EgjgO3BEfG71uDjC_ehQw" association="_PT0o4O3DEfG71uDjC_ehQw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_PT1P8-3DEfG71uDjC_ehQw" name="accomodation office staff" type="_rB35wO3CEfG71uDjC_ehQw" association="_PT0o4O3DEfG71uDjC_ehQw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_n0FSoO3DEfG71uDjC_ehQw" memberEnd="_n0F5su3DEfG71uDjC_ehQw _n0F5s-3DEfG71uDjC_ehQw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_n0F5sO3DEfG71uDjC_ehQw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_n0F5se3DEfG71uDjC_ehQw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_n0F5su3DEfG71uDjC_ehQw" name="record invoices againt budget " type="_8hMFwO3BEfG71uDjC_ehQw" association="_n0FSoO3DEfG71uDjC_ehQw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_n0F5s-3DEfG71uDjC_ehQw" name="accomodation office staff" type="_rB35wO3CEfG71uDjC_ehQw" association="_n0FSoO3DEfG71uDjC_ehQw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_rMAQsO3DEfG71uDjC_ehQw" memberEnd="_rMAQs-3DEfG71uDjC_ehQw _rMAQtO3DEfG71uDjC_ehQw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_rMAQse3DEfG71uDjC_ehQw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_rMAQsu3DEfG71uDjC_ehQw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_rMAQs-3DEfG71uDjC_ehQw" name="create work order" type="_9BR7EO3BEfG71uDjC_ehQw" association="_rMAQsO3DEfG71uDjC_ehQw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_rMAQtO3DEfG71uDjC_ehQw" name="accomodation office staff" type="_rB35wO3CEfG71uDjC_ehQw" association="_rMAQsO3DEfG71uDjC_ehQw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_tdt0oO3DEfG71uDjC_ehQw" memberEnd="_tdubsu3DEfG71uDjC_ehQw _tdubs-3DEfG71uDjC_ehQw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_tdubsO3DEfG71uDjC_ehQw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_tdubse3DEfG71uDjC_ehQw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_tdubsu3DEfG71uDjC_ehQw" name="assign contractors " type="_9euFAO3BEfG71uDjC_ehQw" association="_tdt0oO3DEfG71uDjC_ehQw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_tdubs-3DEfG71uDjC_ehQw" name="accomodation office staff" type="_rB35wO3CEfG71uDjC_ehQw" association="_tdt0oO3DEfG71uDjC_ehQw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_wXGckO3DEfG71uDjC_ehQw" memberEnd="_wXHDou3DEfG71uDjC_ehQw _wXHDo-3DEfG71uDjC_ehQw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_wXHDoO3DEfG71uDjC_ehQw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_wXHDoe3DEfG71uDjC_ehQw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_wXHDou3DEfG71uDjC_ehQw" name="approve invoices" type="__GFrcO3BEfG71uDjC_ehQw" association="_wXGckO3DEfG71uDjC_ehQw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_wXHDo-3DEfG71uDjC_ehQw" name="accomodation office staff" type="_rB35wO3CEfG71uDjC_ehQw" association="_wXGckO3DEfG71uDjC_ehQw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_0sqHkO3DEfG71uDjC_ehQw" memberEnd="_0squou3DEfG71uDjC_ehQw _0srVsO3DEfG71uDjC_ehQw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_0squoO3DEfG71uDjC_ehQw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_0squoe3DEfG71uDjC_ehQw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_0squou3DEfG71uDjC_ehQw" name="track work order progress" type="_91ipkO3BEfG71uDjC_ehQw" association="_0sqHkO3DEfG71uDjC_ehQw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_0srVsO3DEfG71uDjC_ehQw" name="external contractor" type="_o_7QIO3CEfG71uDjC_ehQw" association="_0sqHkO3DEfG71uDjC_ehQw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_1lLD8O3DEfG71uDjC_ehQw" memberEnd="_1lLrAu3DEfG71uDjC_ehQw _1lLrA-3DEfG71uDjC_ehQw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_1lLrAO3DEfG71uDjC_ehQw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_1lLrAe3DEfG71uDjC_ehQw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_1lLrAu3DEfG71uDjC_ehQw" name="submit invoices" type="_-WpLgO3BEfG71uDjC_ehQw" association="_1lLD8O3DEfG71uDjC_ehQw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_1lLrA-3DEfG71uDjC_ehQw" name="external contractor" type="_o_7QIO3CEfG71uDjC_ehQw" association="_1lLD8O3DEfG71uDjC_ehQw"/>
+  </packagedElement>
 </uml:Model>

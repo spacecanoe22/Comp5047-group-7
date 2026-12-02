@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_1b6OoO6REfGtrN0NBPOCJg" name="uniDorm task4">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_1goWkO6REfGtrN0NBPOCJg">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Package" xmi:id="_qU62oO6SEfGtrN0NBPOCJg" name="UniDormAccomodation Office Subsystem">
+    <packagedElement xmi:type="uml:Component" xmi:id="_1sWB4O6SEfGtrN0NBPOCJg" name="Accomodation Office Web Portal">
+      <packagedElement xmi:type="uml:Usage" xmi:id="_qOLjMO6XEfGtrN0NBPOCJg" client="_1sWB4O6SEfGtrN0NBPOCJg" supplier="_pXcFQO6TEfGtrN0NBPOCJg"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_6M2mYO6XEfGtrN0NBPOCJg" client="_1sWB4O6SEfGtrN0NBPOCJg" supplier="_8UXpUO6TEfGtrN0NBPOCJg"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_7IHUwO6XEfGtrN0NBPOCJg" client="_1sWB4O6SEfGtrN0NBPOCJg" supplier="_rc4HwO6TEfGtrN0NBPOCJg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_27wbUO6SEfGtrN0NBPOCJg" name="Room Allocation Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_nHzoIO6XEfGtrN0NBPOCJg" client="_27wbUO6SEfGtrN0NBPOCJg" supplier="_qY9zsO6TEfGtrN0NBPOCJg" contract="_qY9zsO6TEfGtrN0NBPOCJg"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_QYXmUO6YEfGtrN0NBPOCJg" client="_27wbUO6SEfGtrN0NBPOCJg" supplier="_WaUzoO6WEfGtrN0NBPOCJg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_4eeyUO6SEfGtrN0NBPOCJg" name="Work Order and Contractor Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_jAKdUO6XEfGtrN0NBPOCJg" client="_4eeyUO6SEfGtrN0NBPOCJg" supplier="_n5KwcO6TEfGtrN0NBPOCJg" contract="_n5KwcO6TEfGtrN0NBPOCJg"/>
+      <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_wHcukO6VEfGtrN0NBPOCJg" name="PrimitiveType1"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_Ofv30O6YEfGtrN0NBPOCJg" client="_4eeyUO6SEfGtrN0NBPOCJg" supplier="_XAVqwO6WEfGtrN0NBPOCJg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_66Dc4O6SEfGtrN0NBPOCJg" name="Admission Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_eDUv4O6XEfGtrN0NBPOCJg" client="_66Dc4O6SEfGtrN0NBPOCJg" supplier="_pXcFQO6TEfGtrN0NBPOCJg" contract="_pXcFQO6TEfGtrN0NBPOCJg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_8Ff8UO6SEfGtrN0NBPOCJg" name="Compliance and Safety Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_lIe0sO6XEfGtrN0NBPOCJg" client="_8Ff8UO6SEfGtrN0NBPOCJg" supplier="_rc4HwO6TEfGtrN0NBPOCJg" contract="_rc4HwO6TEfGtrN0NBPOCJg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_n5KwcO6TEfGtrN0NBPOCJg" name="IWorkOrderManagment">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_vnWx4O6YEfGtrN0NBPOCJg" name="createWorkOrder(roomID,priority)"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="__KtLAO6YEfGtrN0NBPOCJg" name="assigncontractors(workorderID)"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_pXcFQO6TEfGtrN0NBPOCJg" name="IAddmissions">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_9YSDwO6bEfGtrN0NBPOCJg" name="processApplication(applicationId)"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_DhuHMO6cEfGtrN0NBPOCJg" name="verifyStudentEligibility(StudentId)"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_qY9zsO6TEfGtrN0NBPOCJg" name="IRoomAllocation">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_wJ2wEO6aEfGtrN0NBPOCJg" name="runAutomatedAllocation(StudentId,year)"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_3JsQAO6aEfGtrN0NBPOCJg" name="assignRoom(StudentID,roomID,)"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_rc4HwO6TEfGtrN0NBPOCJg" name="ISafetyCompliance">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_KJxrMO6aEfGtrN0NBPOCJg" name="scheduleSafetyInspection(StudentId,year)"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_YCcrMO6aEfGtrN0NBPOCJg" name="logComplianceCertificate(buildingId,ApprovedcodeMembership)"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_8UXpUO6TEfGtrN0NBPOCJg" name="IContractorBilling">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_q8cFcO6ZEfGtrN0NBPOCJg" name="submitInvoice(WorkOrderId,amout)"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_5fPnkO6ZEfGtrN0NBPOCJg" name="ApproveInvoice(staffId, InvoicedId)"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_ruxMMO6XEfGtrN0NBPOCJg" client="_6M2mYO6XEfGtrN0NBPOCJg" supplier="_n5KwcO6TEfGtrN0NBPOCJg"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_8XLI4O6XEfGtrN0NBPOCJg" client="_1sWB4O6SEfGtrN0NBPOCJg" supplier="_qY9zsO6TEfGtrN0NBPOCJg"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_PKdowO6YEfGtrN0NBPOCJg" client="_4eeyUO6SEfGtrN0NBPOCJg" supplier="_YJIe0O6WEfGtrN0NBPOCJg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_WaUzoO6WEfGtrN0NBPOCJg" name="IStudentProfileAndTicketAPI">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_-UEzEO6aEfGtrN0NBPOCJg" name="getStudentPrefrences(StudentId,)"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_SEpakO6bEfGtrN0NBPOCJg" name="getStudentAccesibilityNeeds(StudentId)"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_XAVqwO6WEfGtrN0NBPOCJg" name="IWardenMaintenanceAPI">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_nyx68O6bEfGtrN0NBPOCJg" name="getEscalatedTickets(StudentId)"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_YJIe0O6WEfGtrN0NBPOCJg" name="ITenantConfigAndAuthAPI">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_butsIO6bEfGtrN0NBPOCJg" name="verifyTokenAndRole(Token,tenantId)"/>
+  </packagedElement>
+</uml:Model>

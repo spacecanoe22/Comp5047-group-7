@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_XOHHYO6eEfGtrN0NBPOCJg" type="PapyrusUMLComponentDiagram" name="WholeSubsystemArchitecture" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_gy20EO6eEfGtrN0NBPOCJg" type="Package_Shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_gy20Eu6eEfGtrN0NBPOCJg" type="Package_NameLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_gy20E-6eEfGtrN0NBPOCJg" type="Package_PackagedElementCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_o_al0O6eEfGtrN0NBPOCJg" type="Component_PackagedElementShape_CN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_o_al0u6eEfGtrN0NBPOCJg" type="Component_NameLabel_CN"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_o_al0-6eEfGtrN0NBPOCJg" type="Component_FloatingNameLabel_CN">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_o_al1O6eEfGtrN0NBPOCJg" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_o_al1e6eEfGtrN0NBPOCJg" type="Component_StructureCompartment_CN">
+          <styles xmi:type="notation:TitleStyle" xmi:id="_o_al1u6eEfGtrN0NBPOCJg"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_o_al1-6eEfGtrN0NBPOCJg"/>
+        </children>
+        <element xmi:type="uml:Component" href="task%204b%20-whole%20Subsystem%20Architecture.uml#_o_YwoO6eEfGtrN0NBPOCJg"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_o_al0e6eEfGtrN0NBPOCJg" x="54" y="32" width="341" height="201"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_q1rj4O6eEfGtrN0NBPOCJg" type="Component_PackagedElementShape_CN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_q1rj4u6eEfGtrN0NBPOCJg" type="Component_NameLabel_CN"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_q1rj4-6eEfGtrN0NBPOCJg" type="Component_FloatingNameLabel_CN">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_q1rj5O6eEfGtrN0NBPOCJg" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_q1rj5e6eEfGtrN0NBPOCJg" type="Component_StructureCompartment_CN">
+          <styles xmi:type="notation:TitleStyle" xmi:id="_q1rj5u6eEfGtrN0NBPOCJg"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_q1rj5-6eEfGtrN0NBPOCJg"/>
+        </children>
+        <element xmi:type="uml:Component" href="task%204b%20-whole%20Subsystem%20Architecture.uml#_q1pHoO6eEfGtrN0NBPOCJg"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_q1rj4e6eEfGtrN0NBPOCJg" x="854" y="52" width="481" height="221"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_sQHhkO6eEfGtrN0NBPOCJg" type="Component_PackagedElementShape_CN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_sQHhku6eEfGtrN0NBPOCJg" type="Component_NameLabel_CN"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_sQHhk-6eEfGtrN0NBPOCJg" type="Component_FloatingNameLabel_CN">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_sQHhlO6eEfGtrN0NBPOCJg" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_sQHhle6eEfGtrN0NBPOCJg" type="Component_StructureCompartment_CN">
+          <styles xmi:type="notation:TitleStyle" xmi:id="_sQHhlu6eEfGtrN0NBPOCJg"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sQHhl-6eEfGtrN0NBPOCJg"/>
+        </children>
+        <element xmi:type="uml:Component" href="task%204b%20-whole%20Subsystem%20Architecture.uml#_sQGTcO6eEfGtrN0NBPOCJg"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sQHhke6eEfGtrN0NBPOCJg" x="54" y="532" width="401" height="241"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_thaKUO6eEfGtrN0NBPOCJg" type="Component_PackagedElementShape_CN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_thaxYO6eEfGtrN0NBPOCJg" type="Component_NameLabel_CN"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_thaxYe6eEfGtrN0NBPOCJg" type="Component_FloatingNameLabel_CN">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_thaxYu6eEfGtrN0NBPOCJg" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_thaxY-6eEfGtrN0NBPOCJg" type="Component_StructureCompartment_CN">
+          <styles xmi:type="notation:TitleStyle" xmi:id="_thaxZO6eEfGtrN0NBPOCJg"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_thaxZe6eEfGtrN0NBPOCJg"/>
+        </children>
+        <element xmi:type="uml:Component" href="task%204b%20-whole%20Subsystem%20Architecture.uml#_thYVIO6eEfGtrN0NBPOCJg"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_thaKUe6eEfGtrN0NBPOCJg" x="914" y="472" width="481" height="261"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_gy20FO6eEfGtrN0NBPOCJg"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gy20Fe6eEfGtrN0NBPOCJg"/>
+    </children>
+    <element xmi:type="uml:Package" href="task%204b%20-whole%20Subsystem%20Architecture.uml#_gy1l8O6eEfGtrN0NBPOCJg"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_gy20Ee6eEfGtrN0NBPOCJg" x="80" y="40" width="1701" height="921"/>
+  </children>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_XOHHYe6eEfGtrN0NBPOCJg" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_XOHHYu6eEfGtrN0NBPOCJg"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_XOHHY-6eEfGtrN0NBPOCJg" diagramKindId="org.eclipse.papyrus.uml.diagram.component.root.package">
+    <owner xmi:type="uml:Model" href="task%204b%20-whole%20Subsystem%20Architecture.uml#_FmE5sO6eEfGtrN0NBPOCJg"/>
+  </styles>
+  <element xmi:type="uml:Model" href="task%204b%20-whole%20Subsystem%20Architecture.uml#_FmE5sO6eEfGtrN0NBPOCJg"/>
+</notation:Diagram>

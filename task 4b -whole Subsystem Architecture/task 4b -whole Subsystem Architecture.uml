@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_FmE5sO6eEfGtrN0NBPOCJg" name="task 4b -whole Subsystem Architecture">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_FnkHcO6eEfGtrN0NBPOCJg">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Package" xmi:id="_gy1l8O6eEfGtrN0NBPOCJg" name="UniDorm Cloud-Native SAAS Platform">
+    <packagedElement xmi:type="uml:Component" xmi:id="_o_YwoO6eEfGtrN0NBPOCJg" name="Component1"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_q1pHoO6eEfGtrN0NBPOCJg" name="Component2"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_sQGTcO6eEfGtrN0NBPOCJg" name="Component3"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_thYVIO6eEfGtrN0NBPOCJg" name="Component4"/>
+  </packagedElement>
+</uml:Model>

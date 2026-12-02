@@ -4,9 +4,31 @@
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
   <packagedElement xmi:type="uml:Package" xmi:id="_gy1l8O6eEfGtrN0NBPOCJg" name="UniDorm Cloud-Native SAAS Platform">
-    <packagedElement xmi:type="uml:Component" xmi:id="_o_YwoO6eEfGtrN0NBPOCJg" name="Component1"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_q1pHoO6eEfGtrN0NBPOCJg" name="Component2"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_sQGTcO6eEfGtrN0NBPOCJg" name="Component3"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_thYVIO6eEfGtrN0NBPOCJg" name="Component4"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_o_YwoO6eEfGtrN0NBPOCJg" name="UniDorm Warden Subsystem">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_M09a4O6hEfGtrN0NBPOCJg" client="_o_YwoO6eEfGtrN0NBPOCJg" supplier="_l32igO6fEfGtrN0NBPOCJg" contract="_l32igO6fEfGtrN0NBPOCJg"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_g6ZfIO6hEfGtrN0NBPOCJg" client="_o_YwoO6eEfGtrN0NBPOCJg" supplier="_kjf-sO6fEfGtrN0NBPOCJg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_q1pHoO6eEfGtrN0NBPOCJg" name="UniDorm Student SubSystem">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_DW16oO6hEfGtrN0NBPOCJg" client="_q1pHoO6eEfGtrN0NBPOCJg" supplier="_lG3xgO6fEfGtrN0NBPOCJg" contract="_lG3xgO6fEfGtrN0NBPOCJg"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_e8g2IO6hEfGtrN0NBPOCJg" client="_q1pHoO6eEfGtrN0NBPOCJg" supplier="_kjf-sO6fEfGtrN0NBPOCJg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_sQGTcO6eEfGtrN0NBPOCJg" name="UniDorm Platform Operator Subsystem">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_OviRMO6hEfGtrN0NBPOCJg" client="_sQGTcO6eEfGtrN0NBPOCJg" supplier="_kjf-sO6fEfGtrN0NBPOCJg" contract="_kjf-sO6fEfGtrN0NBPOCJg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_thYVIO6eEfGtrN0NBPOCJg" name="UniDorm Accomodation Office Subsystem">
+      <packagedElement xmi:type="uml:Usage" xmi:id="_SUGkIO6hEfGtrN0NBPOCJg" client="_thYVIO6eEfGtrN0NBPOCJg" supplier="_lG3xgO6fEfGtrN0NBPOCJg"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_XtMIsO6hEfGtrN0NBPOCJg" client="_thYVIO6eEfGtrN0NBPOCJg" supplier="_l32igO6fEfGtrN0NBPOCJg"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_YmAAAO6hEfGtrN0NBPOCJg" client="_thYVIO6eEfGtrN0NBPOCJg" supplier="_kjf-sO6fEfGtrN0NBPOCJg"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_kjf-sO6fEfGtrN0NBPOCJg" name="ITenantConfigAndAuthAPI">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_4E6TYO6gEfGtrN0NBPOCJg" name="verifyTokenandrole(token, tenantId)"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_lG3xgO6fEfGtrN0NBPOCJg" name="IStudentProfileAndTicketsApI">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_6h8zAO6fEfGtrN0NBPOCJg" name="getStudentPrefrences(StudentId)"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_FUUJYO6gEfGtrN0NBPOCJg" name="getStudentAccesibilityNeeds(StudentId)"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_l32igO6fEfGtrN0NBPOCJg" name="IWardenMaintenanceAPI">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_p0RfUO6gEfGtrN0NBPOCJg" name="getEscelatedTickets(tenantId)"/>
+    </packagedElement>
   </packagedElement>
 </uml:Model>

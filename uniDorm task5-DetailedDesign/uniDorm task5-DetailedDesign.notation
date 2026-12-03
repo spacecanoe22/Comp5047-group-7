@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_FFS5IO6kEfGtrN0NBPOCJg" type="PapyrusUMLClassDiagram" name="UniDorm Task 5 DetailedDesign" measurementUnit="Pixel">
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_FFS5Ie6kEfGtrN0NBPOCJg" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_FFS5Iu6kEfGtrN0NBPOCJg"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_FFS5I-6kEfGtrN0NBPOCJg" diagramKindId="org.eclipse.papyrus.uml.diagram.class">
+    <owner xmi:type="uml:Model" href="uniDorm%20task5-DetailedDesign.uml#_1-R2sO6jEfGtrN0NBPOCJg"/>
+  </styles>
+  <element xmi:type="uml:Model" href="uniDorm%20task5-DetailedDesign.uml#_1-R2sO6jEfGtrN0NBPOCJg"/>
+</notation:Diagram>

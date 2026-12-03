@@ -80,6 +80,13 @@
       <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sLQNsO60EfGtrN0NBPOCJg" value="*"/>
     </ownedEnd>
   </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_LTsacO63EfGtrN0NBPOCJg" name="Interaction12">
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_B4gc8O64EfGtrN0NBPOCJg" name="Lifeline1"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_CgN9MO64EfGtrN0NBPOCJg" name="Lifeline2"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_DHagEO64EfGtrN0NBPOCJg" name="Lifeline3"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_DsY1YO64EfGtrN0NBPOCJg" name="Lifeline4"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_ESucoO64EfGtrN0NBPOCJg" name="Lifeline5"/>
+  </packagedElement>
   <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3YIJEO6kEfGtrN0NBPOCJg">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3YJ-QO6kEfGtrN0NBPOCJg" source="http://www.eclipse.org/uml2/2.0.0/UML">
       <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_Kv8EIKFXEeS_KNX0nfvIVQ"/>

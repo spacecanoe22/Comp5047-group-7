@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_1-R2sO6jEfGtrN0NBPOCJg" name="uniDorm task5-DetailedDesign">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_2AxKAO6jEfGtrN0NBPOCJg">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Class" xmi:id="_SXIioO6kEfGtrN0NBPOCJg" name="WorkOrderController">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_sa2pkO6sEfGtrN0NBPOCJg" name="workOrderService" visibility="private" type="_UHH5kO6kEfGtrN0NBPOCJg"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_0zcsMO6sEfGtrN0NBPOCJg" name="createWorkOrder(roomId : String, description : String, priority : String, tenantid : String) : WorkOrder"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_D7d0MO6tEfGtrN0NBPOCJg" name="assignContractor(workOrderId : String, contractorId : String , tenantId : String) : Boolean"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_jsk1YO6tEfGtrN0NBPOCJg" name="updateWorkOrderStatus(workOrderId : String, Status : String, notes : String , tenantId : String) : Boolean "/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_2IU_AO6tEfGtrN0NBPOCJg" name="submitInvoice(workOrderId: String, invoiceRef : String, amount : Float, contractorId : String, tenantId: String)  : contractorInvoice"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_p0XvgO6sEfGtrN0NBPOCJg" name="String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_UHH5kO6kEfGtrN0NBPOCJg" name="WorkOrderService">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_WNhZ0O6uEfGtrN0NBPOCJg" name="repositiry" visibility="private" type="_Ur9sAO6kEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_GwBXwO6zEfGtrN0NBPOCJg" name="workorderrepository" type="_Ur9sAO6kEfGtrN0NBPOCJg" association="_Gv74MO6zEfGtrN0NBPOCJg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_GwBXwe6zEfGtrN0NBPOCJg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_GwBXwu6zEfGtrN0NBPOCJg" value="1"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_dqZbEO6uEfGtrN0NBPOCJg" name="validateWorkOrder(description : String, priority : String) Boolean "/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_t8bfIO6uEfGtrN0NBPOCJg" name="processAssiggnment(workOrderId : String, contractorId : String, tenantId : String) :Boolean"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_CCDwoO6vEfGtrN0NBPOCJg" name="calculateSLADeadline(priority: String) : DateTime"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_LzKeUO6vEfGtrN0NBPOCJg" name="processInvoice(workOrderId : String,invoiceRef: String, amount : Float,contractorId: String,tenantId: String) :ContractorInvoice"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_K07w8O6uEfGtrN0NBPOCJg" name="String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_Ur9sAO6kEfGtrN0NBPOCJg" name="WorkOrderRepository">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_iakwEO6vEfGtrN0NBPOCJg" name="dbConnection" visibility="private" type="_p0XvgO6sEfGtrN0NBPOCJg"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_x-0hEO6vEfGtrN0NBPOCJg" name="saveWorkOrder(order : WorkOrder) : WorkOrder"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_85SqkO6vEfGtrN0NBPOCJg" name="findWorkOrderById(workOrderId: String, tenantId : String) :WorkOrder"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_HJBN8O6wEfGtrN0NBPOCJg" name="updateWorkOrder(order : WorkOrder) : Boolean"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_NfSzgO6wEfGtrN0NBPOCJg" name="saveInvoice(invoice : contractorInvoice) ContractorInvoice"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_YLP_4O6wEfGtrN0NBPOCJg" name="existsInvoiceRef(invoiceRefrence: String,tenantId: String) : Boolean"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_kkFaQO6vEfGtrN0NBPOCJg" name="String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_VJIJIO6kEfGtrN0NBPOCJg" name="WorkOrder" visibility="private">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_MRNegO6qEfGtrN0NBPOCJg" name="workOrderId" visibility="private" type="_IZPHYO6qEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_TqPhkO6qEfGtrN0NBPOCJg" name="tenantId" visibility="private" type="_IZPHYO6qEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_afMAIO6qEfGtrN0NBPOCJg" name="roomId" visibility="private" type="_IZPHYO6qEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_eAgKwO6qEfGtrN0NBPOCJg" name="contractorId" visibility="private" type="_IZPHYO6qEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_jCxx0O6qEfGtrN0NBPOCJg" name="description" visibility="private" type="_IZPHYO6qEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_m4OZYO6qEfGtrN0NBPOCJg" name="priority" visibility="private" type="_IZPHYO6qEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_xjaJsO6qEfGtrN0NBPOCJg" name="status" visibility="private" type="_IZPHYO6qEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_PSyjsO6rEfGtrN0NBPOCJg" name="SlaDeadline" visibility="private" type="_IZPHYO6qEfGtrN0NBPOCJg"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_ga234O6rEfGtrN0NBPOCJg" name="assignContractor(contractorId : string,deadline : DateTime) : Boolean"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_17LlwO6rEfGtrN0NBPOCJg" name="updateStatus(newStatus : String, notes : String) : Boolean"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_H4-BAO6sEfGtrN0NBPOCJg" name="isSLABreached(currentTime: DateTime) : Boolean"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_IZPHYO6qEfGtrN0NBPOCJg" name="String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_VnHFoO6kEfGtrN0NBPOCJg" name="ContractorInvoice">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_lhuRwO6wEfGtrN0NBPOCJg" name="invoiceId" visibility="private" type="_p0XvgO6sEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_uAi4MO6wEfGtrN0NBPOCJg" name="invoiceRefrence" visibility="private" type="_p0XvgO6sEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_4EfpYO6wEfGtrN0NBPOCJg" name="workOrderId" visibility="private" type="_p0XvgO6sEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Tc-dcO6xEfGtrN0NBPOCJg" name="contractorId" visibility="private" type="_p0XvgO6sEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_WSTr0O6xEfGtrN0NBPOCJg" name="budgetCode" visibility="private" type="_p0XvgO6sEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_kpqy8O6xEfGtrN0NBPOCJg" name="amount" visibility="private" type="_sjsDMO6xEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_-FV8EO6xEfGtrN0NBPOCJg" name="isApproved" type="_0JpvAO6xEfGtrN0NBPOCJg"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_cCR0cu6zEfGtrN0NBPOCJg" name="workorder" type="_VJIJIO6kEfGtrN0NBPOCJg" association="_cCRNYO6zEfGtrN0NBPOCJg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_cCSbgO6zEfGtrN0NBPOCJg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_cCSbge6zEfGtrN0NBPOCJg" value="1"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_2hGHgO6xEfGtrN0NBPOCJg" name="approveInvoice(staffId: String) : boolean"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_o8vnIO6wEfGtrN0NBPOCJg" name="String"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_sjsDMO6xEfGtrN0NBPOCJg" name="Float"/>
+    <nestedClassifier xmi:type="uml:PrimitiveType" xmi:id="_0JpvAO6xEfGtrN0NBPOCJg" name="Boolean"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_m3xz0O6yEfGtrN0NBPOCJg" client="_SXIioO6kEfGtrN0NBPOCJg" supplier="_UHH5kO6kEfGtrN0NBPOCJg"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_yD3RwO6yEfGtrN0NBPOCJg" client="_UHH5kO6kEfGtrN0NBPOCJg" supplier="_VJIJIO6kEfGtrN0NBPOCJg"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Gv74MO6zEfGtrN0NBPOCJg" memberEnd="_GwBXwO6zEfGtrN0NBPOCJg _GwBXw-6zEfGtrN0NBPOCJg">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_GwAwsO6zEfGtrN0NBPOCJg" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_GwAwse6zEfGtrN0NBPOCJg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_GwBXw-6zEfGtrN0NBPOCJg" name="workorderservice" type="_UHH5kO6kEfGtrN0NBPOCJg" association="_Gv74MO6zEfGtrN0NBPOCJg"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_cCRNYO6zEfGtrN0NBPOCJg" memberEnd="_cCR0cu6zEfGtrN0NBPOCJg _cCSbgu6zEfGtrN0NBPOCJg">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_cCR0cO6zEfGtrN0NBPOCJg" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_cCR0ce6zEfGtrN0NBPOCJg" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_cCSbgu6zEfGtrN0NBPOCJg" name="contractorinvoice" type="_VnHFoO6kEfGtrN0NBPOCJg" aggregation="composite" association="_cCRNYO6zEfGtrN0NBPOCJg">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_sLNKYO60EfGtrN0NBPOCJg"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_sLQNsO60EfGtrN0NBPOCJg" value="*"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_LTsacO63EfGtrN0NBPOCJg" name="Interaction12">
+    <ownedComment xmi:type="uml:Comment" xmi:id="_2VLtQO7DEfGtrN0NBPOCJg">
+      <body>[else]; return false</body>
+    </ownedComment>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_B4gc8O64EfGtrN0NBPOCJg" name="staff : AccomodationOfficer" coveredBy="_5gjzMO66EfGtrN0NBPOCJg _5gwAdO66EfGtrN0NBPOCJg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_CgN9MO64EfGtrN0NBPOCJg" name=":WorkOrderController" coveredBy="_Phodse67EfGtrN0NBPOCJg _5gjzMe66EfGtrN0NBPOCJg _5gwAc-66EfGtrN0NBPOCJg _Ph0q8u67EfGtrN0NBPOCJg _5guyUO66EfGtrN0NBPOCJg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_DHagEO64EfGtrN0NBPOCJg" name=":WorkOrderService" coveredBy="_ZH2s4O7CEfGtrN0NBPOCJg _sraBgO7BEfGtrN0NBPOCJg _ZIHyoO7CEfGtrN0NBPOCJg _sroD8u7BEfGtrN0NBPOCJg _Phodsu67EfGtrN0NBPOCJg _zlP14O67EfGtrN0NBPOCJg _Ph0q8e67EfGtrN0NBPOCJg _zld4Uu67EfGtrN0NBPOCJg _Phy1wO67EfGtrN0NBPOCJg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_DsY1YO64EfGtrN0NBPOCJg" name=":WorkOrderRepository" coveredBy="_ZH2s4e7CEfGtrN0NBPOCJg _ZIHLke7CEfGtrN0NBPOCJg _M3kxkO7DEfGtrN0NBPOCJg _M3lYoO7DEfGtrN0NBPOCJg _zld4Ue67EfGtrN0NBPOCJg _zlP14e67EfGtrN0NBPOCJg _zlcDIO67EfGtrN0NBPOCJg _ZIF9cO7CEfGtrN0NBPOCJg"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_ESucoO64EfGtrN0NBPOCJg" name="order: WorkOrder" coveredBy="_sraBge7BEfGtrN0NBPOCJg _M3kxkO7DEfGtrN0NBPOCJg _M3lYoO7DEfGtrN0NBPOCJg _sroD8e7BEfGtrN0NBPOCJg _srnc4O7BEfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_5gjzMO66EfGtrN0NBPOCJg" name="Message6SendEvent" covered="_B4gc8O64EfGtrN0NBPOCJg" message="_5gjMIO66EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Phodse67EfGtrN0NBPOCJg" name="Message13SendEvent" covered="_CgN9MO64EfGtrN0NBPOCJg" message="_PhodsO67EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZH2s4O7CEfGtrN0NBPOCJg" name="Message34SendEvent" covered="_DHagEO64EfGtrN0NBPOCJg" message="_ZH2F0O7CEfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZH2s4e7CEfGtrN0NBPOCJg" name="Message34ReceiveEvent" covered="_DsY1YO64EfGtrN0NBPOCJg" message="_ZH2F0O7CEfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_ZIF9cO7CEfGtrN0NBPOCJg" name="BehaviorExecutionSpecification37" covered="_DsY1YO64EfGtrN0NBPOCJg" finish="_ZIHLke7CEfGtrN0NBPOCJg" start="_ZH2s4e7CEfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sraBgO7BEfGtrN0NBPOCJg" name="Message27SendEvent" covered="_DHagEO64EfGtrN0NBPOCJg" message="_srZacO7BEfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sraBge7BEfGtrN0NBPOCJg" name="Message27ReceiveEvent" covered="_ESucoO64EfGtrN0NBPOCJg" message="_srZacO7BEfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_srnc4O7BEfGtrN0NBPOCJg" name="BehaviorExecutionSpecification30" covered="_ESucoO64EfGtrN0NBPOCJg" finish="_sroD8e7BEfGtrN0NBPOCJg" start="_sraBge7BEfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZIHLke7CEfGtrN0NBPOCJg" name="Message39SendEvent" covered="_DsY1YO64EfGtrN0NBPOCJg" message="_ZIHLkO7CEfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ZIHyoO7CEfGtrN0NBPOCJg" name="Message39ReceiveEvent" covered="_DHagEO64EfGtrN0NBPOCJg" message="_ZIHLkO7CEfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_M3kxkO7DEfGtrN0NBPOCJg" name="CombinedFragment41" covered="_DsY1YO64EfGtrN0NBPOCJg _ESucoO64EfGtrN0NBPOCJg" interactionOperator="alt">
+      <ownedComment xmi:type="uml:Comment" xmi:id="_VpkysO7DEfGtrN0NBPOCJg" annotatedElement="_M3kxkO7DEfGtrN0NBPOCJg">
+        <body>note([order !+null]</body>
+      </ownedComment>
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_M3lYoO7DEfGtrN0NBPOCJg" name="InteractionOperand0" covered="_DsY1YO64EfGtrN0NBPOCJg _ESucoO64EfGtrN0NBPOCJg">
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_M3lYoe7DEfGtrN0NBPOCJg" name="guard">
+          <specification xmi:type="uml:LiteralString" xmi:id="_iDumQO7DEfGtrN0NBPOCJg" value="order !=null"/>
+        </guard>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_5gjzMe66EfGtrN0NBPOCJg" name="Message6ReceiveEvent" covered="_CgN9MO64EfGtrN0NBPOCJg" message="_5gjMIO66EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_5guyUO66EfGtrN0NBPOCJg" name="BehaviorExecutionSpecification9" covered="_CgN9MO64EfGtrN0NBPOCJg" finish="_5gwAc-66EfGtrN0NBPOCJg" start="_5gjzMe66EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sroD8e7BEfGtrN0NBPOCJg" name="Message32SendEvent" covered="_ESucoO64EfGtrN0NBPOCJg" message="_sroD8O7BEfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_sroD8u7BEfGtrN0NBPOCJg" name="Message32ReceiveEvent" covered="_DHagEO64EfGtrN0NBPOCJg" message="_sroD8O7BEfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Phodsu67EfGtrN0NBPOCJg" name="Message13ReceiveEvent" covered="_DHagEO64EfGtrN0NBPOCJg" message="_PhodsO67EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_Phy1wO67EfGtrN0NBPOCJg" name="BehaviorExecutionSpecification16" covered="_DHagEO64EfGtrN0NBPOCJg" finish="_Ph0q8e67EfGtrN0NBPOCJg" start="_Phodsu67EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_zlP14O67EfGtrN0NBPOCJg" name="Message20SendEvent" covered="_DHagEO64EfGtrN0NBPOCJg" message="_zlPO0O67EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_zld4Ue67EfGtrN0NBPOCJg" name="Message25SendEvent" covered="_DsY1YO64EfGtrN0NBPOCJg" message="_zld4UO67EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Ph0q8e67EfGtrN0NBPOCJg" name="Message18SendEvent" covered="_DHagEO64EfGtrN0NBPOCJg" message="_Ph0q8O67EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_5gwAc-66EfGtrN0NBPOCJg" name="Message11SendEvent" covered="_CgN9MO64EfGtrN0NBPOCJg" message="_5gwAcu66EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_zlP14e67EfGtrN0NBPOCJg" name="Message20ReceiveEvent" covered="_DsY1YO64EfGtrN0NBPOCJg" message="_zlPO0O67EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_zlcDIO67EfGtrN0NBPOCJg" name="BehaviorExecutionSpecification23" covered="_DsY1YO64EfGtrN0NBPOCJg" finish="_zld4Ue67EfGtrN0NBPOCJg" start="_zlP14e67EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_Ph0q8u67EfGtrN0NBPOCJg" name="Message18ReceiveEvent" covered="_CgN9MO64EfGtrN0NBPOCJg" message="_Ph0q8O67EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_zld4Uu67EfGtrN0NBPOCJg" name="Message25ReceiveEvent" covered="_DHagEO64EfGtrN0NBPOCJg" message="_zld4UO67EfGtrN0NBPOCJg"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_5gwAdO66EfGtrN0NBPOCJg" name="Message11ReceiveEvent" covered="_B4gc8O64EfGtrN0NBPOCJg" message="_5gwAcu66EfGtrN0NBPOCJg"/>
+    <message xmi:type="uml:Message" xmi:id="_5gjMIO66EfGtrN0NBPOCJg" name="assignContractor(workOrderId.contractorId,tenantId)" receiveEvent="_5gjzMe66EfGtrN0NBPOCJg" sendEvent="_5gjzMO66EfGtrN0NBPOCJg"/>
+    <message xmi:type="uml:Message" xmi:id="_5gwAcu66EfGtrN0NBPOCJg" name="return confirmation" messageSort="reply" receiveEvent="_5gwAdO66EfGtrN0NBPOCJg" sendEvent="_5gwAc-66EfGtrN0NBPOCJg"/>
+    <message xmi:type="uml:Message" xmi:id="_PhodsO67EfGtrN0NBPOCJg" name="processAssignment(workOrderId,contractorId, tenantId)" receiveEvent="_Phodsu67EfGtrN0NBPOCJg" sendEvent="_Phodse67EfGtrN0NBPOCJg"/>
+    <message xmi:type="uml:Message" xmi:id="_Ph0q8O67EfGtrN0NBPOCJg" name="return Boolean" messageSort="reply" receiveEvent="_Ph0q8u67EfGtrN0NBPOCJg" sendEvent="_Ph0q8e67EfGtrN0NBPOCJg"/>
+    <message xmi:type="uml:Message" xmi:id="_zlPO0O67EfGtrN0NBPOCJg" name="findWorkOrderById(workOrderID,tenantId)" receiveEvent="_zlP14e67EfGtrN0NBPOCJg" sendEvent="_zlP14O67EfGtrN0NBPOCJg"/>
+    <message xmi:type="uml:Message" xmi:id="_zld4UO67EfGtrN0NBPOCJg" name="return order : WorkOrder" messageSort="reply" receiveEvent="_zld4Uu67EfGtrN0NBPOCJg" sendEvent="_zld4Ue67EfGtrN0NBPOCJg"/>
+    <message xmi:type="uml:Message" xmi:id="_srZacO7BEfGtrN0NBPOCJg" name="assignContractor(contractorId,deadline)" receiveEvent="_sraBge7BEfGtrN0NBPOCJg" sendEvent="_sraBgO7BEfGtrN0NBPOCJg"/>
+    <message xmi:type="uml:Message" xmi:id="_sroD8O7BEfGtrN0NBPOCJg" name="return true" messageSort="reply" receiveEvent="_sroD8u7BEfGtrN0NBPOCJg" sendEvent="_sroD8e7BEfGtrN0NBPOCJg"/>
+    <message xmi:type="uml:Message" xmi:id="_ZH2F0O7CEfGtrN0NBPOCJg" name="updateWorkOrde(order)" receiveEvent="_ZH2s4e7CEfGtrN0NBPOCJg" sendEvent="_ZH2s4O7CEfGtrN0NBPOCJg"/>
+    <message xmi:type="uml:Message" xmi:id="_ZIHLkO7CEfGtrN0NBPOCJg" name="return true" messageSort="reply" receiveEvent="_ZIHyoO7CEfGtrN0NBPOCJg" sendEvent="_ZIHLke7CEfGtrN0NBPOCJg"/>
+  </packagedElement>
+  <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_3YIJEO6kEfGtrN0NBPOCJg">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3YJ-QO6kEfGtrN0NBPOCJg" source="http://www.eclipse.org/uml2/2.0.0/UML">
+      <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_Kv8EIKFXEeS_KNX0nfvIVQ"/>
+    </eAnnotations>
+    <appliedProfile xmi:type="uml:Profile" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#ActionLanguage"/>
+  </profileApplication>
+</uml:Model>
